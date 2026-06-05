@@ -1,9 +1,15 @@
+Tutorial following https://neon.com/postgresql/tutorial
+
+branch of the main branch and commit your progress on your own branch
+
 Run compose:
 
-Start
+# Start the service
 `docker compose up -d` or with wipe !important if you change config in docker file `docker compose up --build -d`
 
-Seed database 
+
+## Seed database 
+
 `cd raw-data`
 
 Optional - Remove existing db if you need`docker exec -it postgres-db dropdb -U postgres dvdrental`
@@ -22,13 +28,15 @@ go in bash in docker
 start restore
 `pg_restore -U postgres -d dvdrental /tmp/dump/dvdrental`
 
-Stop
+## Stop
 `docker compose down`
 
-Stop and remove volumes
+## Stop and remove volumes
 
 `docker compose down -v`
 
-Open shell and run commands
+## Misc
+
+### Open shell and run commands
 
 `docker exec -it postgres-db psql -U postgres -d postgresdb -c "SELECT version();"`
