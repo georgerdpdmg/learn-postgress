@@ -1,0 +1,5 @@
+FROM postgres:18
+
+ENV POSTGRES_USER=postgres
+ENV POSTGRES_PASSWORD=rdp
+ENV POSTGRES_DB=dvdrental
